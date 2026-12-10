@@ -1,0 +1,142 @@
+{
+ "count": 979,
+ "next": "https://wger.de/api/v2/exercise/?limit=500&offset=500",
+ "previous": null,
+ "results": [
+  {
+   "id": 9,
+   "uuid": "1b020b3a-3732-4c7e-92fd-a0cec90ed69b",
+   "created": "2023-08-06T10:17:17.422900+02:00",
+   "last_update": "2026-07-23T12:24:53.482746+02:00",
+   "category": 10,
+   "muscles": [
+    11,
+    8
+   ],
+   "muscles_secondary": [
+    10,
+    6
+   ],
+   "equipment": [
+    10
+   ],
+   "variation_group": "a30b1f92-7b73-477e-abb0-e91993c5fb05",
+   "license_author": "deusinvictus"
+  },
+  {
+   "id": 12,
+   "uuid": "53906cd1-61f1-4d56-ac60-e4fcc5824861",
+   "created": "2023-08-06T10:17:17.422900+02:00",
+   "last_update": "2026-10-31T00:06:27.328057+01:00",
+   "category": 9,
+   "muscles": [
+    8
+   ],
+   "muscles_secondary": [],
+   "equipment": [],
+   "variation_group": "0b2e6216-ddb3-48a7-8650-7856df0faa30",
+   "license_author": "flori"
+  },
+  {
+   "id": 20,
+   "uuid": "f24cb758-9c0d-42d4-ad9e-6025c527dd13",
+   "created": "2023-08-06T10:17:17.422900+02:00",
+   "last_update": "2026-07-23T12:24:53.892041+02:00",
+   "category": 13,
+   "muscles": [
+    2
+   ],
+   "muscles_secondary": [
+    9,
+    5
+   ],
+   "equipment": [
+    3
+   ],
+   "variation_group": "e3388987-305b-43b8-9e90-c3bce376b203",
+   "license_author": "trzr23"
+  },
+  {
+   "id": 31,
+   "uuid": "f2733700-aa5d-4df7-bc52-1876ab4fb479",
+   "created": "2023-08-06T10:17:17.422900+02:00",
+   "last_update": "2024-01-17T11:21:01.706493+01:00",
+   "category": 8,
+   "muscles": [],
+   "muscles_secondary": [],
+   "equipment": [
+    3
+   ],
+   "variation_group": null,
+   "license_author": "GrosseHund"
+  },
+  {
+   "id": 41,
+   "uuid": "a6bced3c-72f5-42a3-9438-5569d46f49fd",
+   "created": "2023-08-06T10:17:17.422900+02:00",
+   "last_update": "2026-10-31T00:05:20.354112+01:00",
+   "category": 10,
+   "muscles": [
+    14
+   ],
+   "muscles_secondary": [],
+   "equipment": [
+    1
+   ],
+   "variation_group": "388899f2-169b-4444-b23f-2062e1b8e240",
+   "license_author": "sevae"
+  },
+  {
+   "id": 43,
+   "uuid": "dae6f6ed-9408-4e62-a59a-1a33f4e8ab36",
+   "created": "2023-08-06T10:17:17.422900+02:00",
+   "last_update": "2026-07-23T12:24:54.294120+02:00",
+   "category": 9,
+   "muscles": [
+    10
+   ],
+   "muscles_secondary": [
+    11,
+    8
+   ],
+   "equipment": [
+    1
+   ],
+   "variation_group": "ba010720-728a-4baf-ba8c-e1a37370625b",
+   "license_author": "BePieToday"
+  },
+  {
+   "id": 46,
+   "uuid": "04e7d7e4-f8d2-406d-97df-3df3bceec22c",
+   "created": "2023-08-06T10:17:17.422900+02:00",
+   "last_update": "2024-01-17T11:21:24.281782+01:00",
+   "category": 9,
+   "muscles": [
+    10
+   ],
+   "muscles_secondary": [
+    8
+   ],
+   "equipment": [
+    1
+   ],
+   "variation_group": "c8727770-8ec1-4fe3-ae70-238a9fc46570",
+   "license_author": "Mikko Ruohola"
+  },
+  {
+   "id": 48,
+   "uuid": "67c26c9b-32f3-4b8b-b13a-4d8be4803975",
+   "created": "2023-08-06T10:17:17.422900+02:00",
+   "last_update": "2024-01-17T11:21:28.457117+01:00",
+   "category": 8,
+   "muscles": [],
+   "muscles_secondary": [],
+   "equipment": [
+    1,
+    8
+   ],
+   "variation_group": "34e4c8b8-bafb-4f00-8c0a-bd16da450ddc",
+   "license_author": "burenl"
+  }
+ ]
+}

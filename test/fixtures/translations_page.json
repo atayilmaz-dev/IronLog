@@ -1,0 +1,95 @@
+{
+ "count": 979,
+ "next": "https://wger.de/api/v2/exercise-translation/?language=2&limit=500&offset=500",
+ "previous": null,
+ "results": [
+  {
+   "id": 3099,
+   "uuid": "b46cb745-9cba-4520-b591-b85717ef3e1e",
+   "name": "1 Leg Box Squat",
+   "exercise": 1948,
+   "description": "<p>This exercise requires a sturdy box or a chair. Simple stand ~6 inches in front of it and balance yourself on one leg. From here, begin squatting down in a smooth controlled motion while keeping your other leg straight out in front of you for balance. Slowly sit down on the box, pause for a 1 count and push back up with the working leg, while never letting your other leg touch the ground.</p>\n",
+   "description_source": "This exercise requires a sturdy box or a chair. Simple stand ~6 inches in front of it and balance yourself on one leg. From here, begin squatting down in a smooth controlled motion while keeping your other leg straight out in front of you for balance. Slowly sit down on the box, pause for a 1 count and push back up with the working leg, while never letting your other leg touch the ground.",
+   "created": "2026-04-20T21:39:15.519144+02:00",
+   "language": 2,
+   "license_author": "jesusd"
+  },
+  {
+   "id": 2433,
+   "uuid": "57e34f52-88eb-46ae-9bd8-4ffb7774dbb0",
+   "name": "1-Arm Half-Kneeling Lat Pulldown",
+   "exercise": 1470,
+   "description": "<p>Attach a D-Handle to a high pully. And use your lat muscles to pull the weight single handedly.</p>\n",
+   "description_source": "Attach a D-Handle to a high pully. And use your lat muscles to pull the weight single handedly.",
+   "created": "2025-02-25T21:00:07.681337+01:00",
+   "language": 2,
+   "license_author": "Expenses7000"
+  },
+  {
+   "id": 3121,
+   "uuid": "ea06cbb3-5fe7-48b3-957b-a121ca049401",
+   "name": "1/2 Kneeling Thoracic Rotation",
+   "exercise": 1966,
+   "description": "<ul>\n<li>Begin in a half kneeling position with the\nleg away from the wall stabilized against the wall\nwith a ball.</li>\n<li>With both hands directly in front of\nyou, rotate one arm open attempting to reach\nthe wall behind you.</li>\n<li>Exhale as you rotate, inhale\nas you return to neutral and repeat.</li>\n</ul>\n",
+   "description_source": "- Begin in a half kneeling position with the\nleg away from the wall stabilized against the wall\nwith a ball.\n- With both hands directly in front of\nyou, rotate one arm open attempting to reach\nthe wall behind you.\n- Exhale as you rotate, inhale\nas you return to neutral and repeat.",
+   "created": "2026-05-27T06:23:31.270282+02:00",
+   "language": 2,
+   "license_author": "amwang4"
+  },
+  {
+   "id": 345,
+   "uuid": "c788d643-150a-4ac7-97ef-84643c6419bf",
+   "name": "2 Handed Kettlebell Swing",
+   "exercise": 9,
+   "description": "<ol>\n<li>Stand with your feet slightly wider than shoulder-width, the kettlebell on the floor about 20-30 cm in front of your toes.</li>\n<li>Hinge at the hips with a slight bend in the knees and a flat back, and grip the handle with both hands.</li>\n<li>Hike the kettlebell back between your legs, then drive your hips forward explosively so that it swings forward and up to chest or shoulder height (Russian style, not overhead). Your arms stay straight and relaxed, the power comes from the hips.</li>\n<li>Let the kettlebell swing back down, hinge again as it passes between your legs and go straight into the next rep.</li>\n</ol>\n",
+   "description_source": "1. Stand with your feet slightly wider than shoulder-width, the kettlebell on the floor about 20-30 cm in front of your toes.\n2. Hinge at the hips with a slight bend in the knees and a flat back, and grip the handle with both hands.\n3. Hike the kettlebell back between your legs, then drive your hips forward explosively so that it swings forward and up to chest or shoulder height (Russian style, not overhead). Your arms stay straight and relaxed, the power comes from the hips.\n4. Let the kettlebell swing back down, hinge again as it passes between your legs and go straight into the next rep.",
+   "created": "2023-08-06T10:17:17.349574+02:00",
+   "language": 2,
+   "license_author": "deusinvictus"
+  },
+  {
+   "id": 3073,
+   "uuid": "58dd7dc3-0029-49c4-8e5f-fecbba5ba16e",
+   "name": "3008 Abdominal Crunch",
+   "exercise": 1924,
+   "description": "<p>This is especially for the gym80 device 3008 Abdominal Crunch.</p>\n",
+   "description_source": "This is especially for the gym80 device 3008 Abdominal Crunch.",
+   "created": "2026-03-22T21:00:05.989250+01:00",
+   "language": 2,
+   "license_author": ""
+  },
+  {
+   "id": 2078,
+   "uuid": "bece2c5e-aadc-4d20-bde2-64b5b53f53f0",
+   "name": "3D lunge warmup",
+   "exercise": 1115,
+   "description": "<p>As a warmup, use light dumbbells, one in each hand. Lunge in alternating directions, forward, sideways, backwards and 45 degree angles.</p>\n",
+   "description_source": "As a warmup, use light dumbbells, one in each hand. Lunge in alternating directions, forward, sideways, backwards and 45 degree angles.",
+   "created": "2023-08-06T10:17:17.349574+02:00",
+   "language": 2,
+   "license_author": "philip"
+  },
+  {
+   "id": 1731,
+   "uuid": "66fe654d-3379-46e8-95dc-23e3ce56f25c",
+   "name": "4-count burpees",
+   "exercise": 997,
+   "description": "<p>Starting position:</p>\n<p>Stand straight, feet hip-width apart.</p>\n<p>Steps:</p>\n<ol>\n<li>Squat low and support yourself on the floor with your hands between the knees and in front of your feet, your back straight.</li>\n<li>Keeping your hands on the floor, jump your legs backward into high plank position.</li>\n<li>Jump your feet forward to return to the squat position.</li>\n<li>Repeat.</li>\n</ol>\n",
+   "description_source": "Starting position:\n\nStand straight, feet hip-width apart.\n\nSteps:\n\n1. Squat low and support yourself on the floor with your hands between the knees and in front of your feet, your back straight.\n2. Keeping your hands on the floor, jump your legs backward into high plank position.\n3. Jump your feet forward to return to the squat position.\n4. Repeat.",
+   "created": "2023-08-06T10:17:17.349574+02:00",
+   "language": 2,
+   "license_author": ""
+  },
+  {
+   "id": 2891,
+   "uuid": "44fbff41-9a73-4f67-867f-f8fcc551730e",
+   "name": "45° lateral raises",
+   "exercise": 1754,
+   "description": "<p>Dumbbell raise at an angle halfway between a front raise and a lateral raise.</p>\n",
+   "description_source": "Dumbbell raise at an angle halfway between a front raise and a lateral raise.",
+   "created": "2025-12-19T08:49:51.740306+01:00",
+   "language": 2,
+   "license_author": ""
+  }
+ ]
+}

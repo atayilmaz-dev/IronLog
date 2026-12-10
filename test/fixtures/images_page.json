@@ -1,0 +1,111 @@
+{
+ "count": 299,
+ "next": null,
+ "previous": null,
+ "results": [
+  {
+   "id": 3,
+   "uuid": "ef0b00e2-3323-4e7f-88fe-d71ef34b3384",
+   "exercise": 167,
+   "exercise_uuid": "b186f1f8-4957-44dc-bf30-d0b00064ce6f",
+   "image": "https://wger.de/media/exercise-images/91/Crunches-1.png",
+   "thumbnails": {
+    "small": "https://wger.de/media/exercise-images/91/Crunches-1.png.200x200_q85.png",
+    "medium": "https://wger.de/media/exercise-images/91/Crunches-1.png.400x400_q85.png"
+   },
+   "is_main": true,
+   "style": "1",
+   "license": 1,
+   "license_title": "",
+   "license_object_url": "",
+   "license_author": "",
+   "license_author_url": "",
+   "license_derivative_source_url": "",
+   "author_history": [],
+   "is_ai_generated": false
+  },
+  {
+   "id": 7,
+   "uuid": "bed4f21b-28be-4ef1-bd88-1a4e3db66c5c",
+   "exercise": 427,
+   "exercise_uuid": "cbc5fbc9-9bca-4766-941d-4b6903d4a521",
+   "image": "https://wger.de/media/exercise-images/93/Decline-crunch-1.png",
+   "thumbnails": {
+    "small": "https://wger.de/media/exercise-images/93/Decline-crunch-1.png.200x200_q85.png",
+    "medium": "https://wger.de/media/exercise-images/93/Decline-crunch-1.png.400x400_q85.png"
+   },
+   "is_main": true,
+   "style": "1",
+   "license": 1,
+   "license_title": "",
+   "license_object_url": "",
+   "license_author": "",
+   "license_author_url": "",
+   "license_derivative_source_url": "",
+   "author_history": [],
+   "is_ai_generated": false
+  },
+  {
+   "id": 15,
+   "uuid": "1c37e4e1-5144-4a50-8294-16180a9bc767",
+   "exercise": 76,
+   "exercise_uuid": "3db63138-a047-4a4d-b616-1a0b7dfca105",
+   "image": "https://wger.de/media/exercise-images/88/Narrow-grip-bench-press-1.png",
+   "thumbnails": {
+    "small": "https://wger.de/media/exercise-images/88/Narrow-grip-bench-press-1.png.200x200_q85.png",
+    "medium": "https://wger.de/media/exercise-images/88/Narrow-grip-bench-press-1.png.400x400_q85.png"
+   },
+   "is_main": true,
+   "style": "1",
+   "license": 1,
+   "license_title": "",
+   "license_object_url": "",
+   "license_author": "Everkinetic",
+   "license_author_url": "",
+   "license_derivative_source_url": "",
+   "author_history": [],
+   "is_ai_generated": false
+  },
+  {
+   "id": 19,
+   "uuid": "065f9418-6245-46ae-8e24-b4013ce084e4",
+   "exercise": 95,
+   "exercise_uuid": "bcb7020c-8678-496d-8f4d-aad0e233a5bd",
+   "image": "https://wger.de/media/exercise-images/129/Standing-biceps-curl-1.png",
+   "thumbnails": {
+    "small": "https://wger.de/media/exercise-images/129/Standing-biceps-curl-1.png.200x200_q85.png",
+    "medium": "https://wger.de/media/exercise-images/129/Standing-biceps-curl-1.png.400x400_q85.png"
+   },
+   "is_main": true,
+   "style": "1",
+   "license": 1,
+   "license_title": "",
+   "license_object_url": "",
+   "license_author": "Everkinetic",
+   "license_author_url": "",
+   "license_derivative_source_url": "",
+   "author_history": [],
+   "is_ai_generated": false
+  },
+  {
+   "id": 443,
+   "uuid": "39a0b7e7-9780-425d-84f5-56d10d1690ac",
+   "exercise": 1225,
+   "exercise_uuid": "fd38d854-a244-4646-842b-ef1e0fbfede8",
+   "image": "https://wger.de/media/exercise-images/1225/39a0b7e7-9780-425d-84f5-56d10d1690ac.gif",
+   "thumbnails": null,
+   "is_main": true,
+   "style": "4",
+   "license": 2,
+   "license_title": "Dumbbell wide bicep curls",
+   "license_object_url": "https://www.menshealth.com/uk/how-tos/a748583/dumbbell-bicep-curls/",
+   "license_author": "Lynn_McIntyre",
+   "license_author_url": "",
+   "license_derivative_source_url": "",
+   "author_history": [
+    "Lynn_McIntyre"
+   ],
+   "is_ai_generated": false
+  }
+ ]
+}
