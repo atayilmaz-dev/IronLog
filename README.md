@@ -7,6 +7,12 @@ IronLog, spor salonunda yapılan her seti hızlıca kaydetmeyi, geçmiş antrenm
 Mobil Uygulama Programlama dersi final projesi.
 Ata Yılmaz · 2203022046 · Bilgisayar Mühendisliği · İstanbul Beykent Üniversitesi
 
+## İndir (Android APK)
+
+Android telefona kurulabilen APK dosyası: **[IronLog.apk – son sürüm](https://github.com/atayilmaz-dev/IronLog/releases/latest)**
+
+APK, her güncellemede GitHub Actions tarafından otomatik olarak derlenir. Telefonda dosyayı açınca “bilinmeyen kaynaklardan yükleme” izni istenirse onaylamak yeterlidir.
+
 ## Ekran görüntüleri
 
 | Programs | Workout | Exercises | History | Progress |
@@ -56,7 +62,7 @@ lib/
 
 ## Çalıştırma
 
-Gereksinimler: Flutter 3.50 (Dart 3.14) ve iOS için Xcode. Proje iOS Simulator üzerinde geliştirildi ve test edildi.
+Gereksinimler: Flutter 3.50 (Dart 3.14); iOS için Xcode, Android için Android SDK. Proje iOS Simulator üzerinde geliştirildi; Android APK’sı GitHub Actions ile derlenir.
 
 ```bash
 flutter pub get
